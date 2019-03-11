@@ -1,10 +1,6 @@
 ## <h3>Bem vindo!</h3>
 
 
-<style> 
-  div.a{ text-align: center}
-
-</style>
 <h5>Objetivo do Projeto</h5>
 <div a>
  <p>   Esse projeto tem como principal objetivo atender as funcionalidades básicas de um sistema que faz a interligação de um relacionamento entre um cliente e um número x de prestadores de serviços demandados, de modo que, um agenciador principal faça o processo de ligação, em que, o mesmo possua uma lista de prestadores cadastrados e confiáveis e organize de modo eficiente para que atenda todas as demandas solicitadas por fora.</p>
