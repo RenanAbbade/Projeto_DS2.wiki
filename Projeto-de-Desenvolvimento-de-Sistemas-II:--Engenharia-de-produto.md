@@ -23,7 +23,10 @@
 <img src="https://github.com/RenanAbbade/Projeto_DS2/blob/master/open.PNG" alt="some text" width=700 height=500 style="float:center">
 <br><br>
 <hr>
-<a href="https://github.com/RenanAbbade/Projeto_DS2/blob/master/Especificacao1.pdf">Especificação do cenário  Criar conta para cliente  </a>
+<a href="https://github.com/RenanAbbade/Projeto_DS2/blob/master/Especificacao1.pdf">Especificação do cenário  Criar conta para cliente  </a><br>
+<a href="https://github.com/RenanAbbade/Projeto_DS2/blob/master/Especifica%C3%A7%C3%A3o%202.pdf">Especificação do cenário  Criar conta para cliente  </a><br>
+<a href="https://github.com/RenanAbbade/Projeto_DS2/blob/master/Especifica%C3%A7%C3%A3o%203.pdf">Especificação do cenário  Elaboração do orçamento  </a><br>
+
 </hr>
 
 <hr>
