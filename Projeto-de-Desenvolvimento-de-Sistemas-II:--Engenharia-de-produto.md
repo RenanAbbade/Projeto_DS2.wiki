@@ -21,10 +21,10 @@
 <h4>Abrir o model no StarUML, como apresentado abaixo.</h4>
 
 <img src="https://github.com/RenanAbbade/Projeto_DS2/blob/master/open.PNG" alt="some text" width=700 height=500 style="float:center">
-
+<br><br>
+<hr>
 <a href="https://github.com/RenanAbbade/Projeto_DS2/blob/master/Especificacao1.pdf">Especificação do cenário  Criar conta para cliente  </a>
-
-
+</hr>
 
 <hr>
 <h6> Gabriel Augusto & Renan Abbade </h6>
