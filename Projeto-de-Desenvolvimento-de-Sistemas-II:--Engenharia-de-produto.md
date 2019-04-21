@@ -19,7 +19,7 @@
 <h6> Diagrama de classe, e caso de uso principal reformulado no link abaixo, feito em StarUML </h6>
 <a href="https://github.com/RenanAbbade/Projeto_DS2">UseCase+ClassDiagram.mdj</a>
 <h3>Abrir no StarUML como model, como apresentado abaixo </h3>
-![Como abrir via model no StarUML](https://github.com/RenanAbbade/Projeto_DS2/blob/master/howtoopen.PNG)
+![](https://github.com/RenanAbbade/Projeto_DS2/blob/master/howtoopen.PNG)
 <hr>
 <h6> Gabriel Augusto & Renan Abbade </h6>
 </div>
