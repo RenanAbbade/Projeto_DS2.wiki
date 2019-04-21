@@ -22,9 +22,9 @@
 
 <img src="https://github.com/RenanAbbade/Projeto_DS2/blob/master/open.PNG" alt="some text" width=700 height=500 style="float:center">
 
+<a href="https://github.com/RenanAbbade/Projeto_DS2/blob/master/Especificacao1.pdf">Especificação do cenário  Criar conta para cliente  </a>
 
 
-<embed src="https://github.com/RenanAbbade/Projeto_DS2/blob/master/Especificacao1.pdf" width="760" height="500" type='application/pdf'>
 
 <hr>
 <h6> Gabriel Augusto & Renan Abbade </h6>
