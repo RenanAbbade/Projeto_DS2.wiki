@@ -24,7 +24,7 @@
 
 
 
-<embed src="Especificação 1.pdf" width="760" height="500" type='application/pdf'>
+<embed src="https://github.com/RenanAbbade/Projeto_DS2/blob/master/Especificacao1.pdf" width="760" height="500" type='application/pdf'>
 
 <hr>
 <h6> Gabriel Augusto & Renan Abbade </h6>
