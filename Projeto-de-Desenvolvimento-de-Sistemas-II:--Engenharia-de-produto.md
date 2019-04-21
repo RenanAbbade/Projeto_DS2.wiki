@@ -19,5 +19,7 @@
 
 <hr>
 <h6> Gabriel Augusto & Renan Abbade </h6>
-</div>
+</div><br>
+<h6> Diagrama de classe, e caso de uso principal reformulado no link abaixo, feito em StarUML </h6>
+<h6><a>https://github.com/RenanAbbade/Projeto_DS2</a></h6>
 <hr>
