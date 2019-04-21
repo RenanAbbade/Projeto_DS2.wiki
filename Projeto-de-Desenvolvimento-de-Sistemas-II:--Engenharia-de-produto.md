@@ -22,10 +22,7 @@
 
 <img src="https://github.com/RenanAbbade/Projeto_DS2/blob/master/open.PNG" alt="some text" width=700 height=500 style="float:center">
 
-<table cellpadding="0" cellspacing="0" align="center" width="100%" height="100%">
-<tr>
-<td><iframe src="https://github.com/RenanAbbade/Projeto_DS2/blob/master/Especifica%C3%A7%C3%A3o%201.pdf" width="600" height="780" style="border: none;"></iframe></td>
-</tr>
+<iframe src="https://github.com/RenanAbbade/Projeto_DS2/blob/master/Especifica%C3%A7%C3%A3o%201.pdf" width="600" height="780" style="border: none;"></iframe>
 
 <hr>
 <h6> Gabriel Augusto & Renan Abbade </h6>
