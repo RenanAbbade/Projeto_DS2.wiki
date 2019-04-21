@@ -17,7 +17,7 @@
 <li> Gestor: Faturar o uso do sistema e validar o acesso de todos os usuários, incluindo prestadores, de forma que não haja desvio ou fraude de informações no sistema. </li>
 <li> Prestador de serviços: Oferecer o serviço especifico, atender as demandas do cliente com eficiência e emitir nota fiscal, de modo que seja um serviço legal(perante a lei) e eficaz para os objetivos do cliente.</li><br>
 <h6> Diagrama de classe, e caso de uso principal reformulado no link abaixo, feito em StarUML </h6>
-<h6><a>https://github.com/RenanAbbade/Projeto_DS2</a></h6>
+<a>https://github.com/RenanAbbade/Projeto_DS2</a>
 <hr>
 <h6> Gabriel Augusto & Renan Abbade </h6>
 </div>
