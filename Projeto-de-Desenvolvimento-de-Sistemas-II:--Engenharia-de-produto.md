@@ -20,7 +20,7 @@
 <a href="https://github.com/RenanAbbade/Projeto_DS2">UseCase+ClassDiagram.mdj</a>
 <h4>Abrir o model no StarUML, como apresentado abaixo.</h4>
 
-<img src="https://github.com/RenanAbbade/Projeto_DS2/blob/master/howtoopen.PNG" alt="some text" width=300 height=400 style="float:center">
+<img src="https://github.com/RenanAbbade/Projeto_DS2/blob/master/howtoopen.PNG" alt="some text" width=500 height=400 style="float:center">
 
 
 <hr>
