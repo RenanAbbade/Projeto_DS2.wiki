@@ -18,7 +18,7 @@
 <li> Prestador de serviços: Oferecer o serviço especifico, atender as demandas do cliente com eficiência e emitir nota fiscal, de modo que seja um serviço legal(perante a lei) e eficaz para os objetivos do cliente.</li><br>
 <h6> Diagrama de classe, e caso de uso principal reformulado no link abaixo, feito em StarUML </h6>
 <a href="https://github.com/RenanAbbade/Projeto_DS2">UseCase+ClassDiagram.mdj</a>
-<h3>Abrir no StarUML como model, como apresentado abaixo </h3>
+<h4>Abrir o model no StarUML, como apresentado abaixo.</h4>
 <img src="https://github.com/RenanAbbade/Projeto_DS2/blob/master/howtoopen.PNG" alt="some text" width=300 height=400>
 
 <hr>
