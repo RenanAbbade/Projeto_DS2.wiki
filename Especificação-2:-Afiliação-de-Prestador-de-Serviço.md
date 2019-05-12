@@ -1,3 +1,7 @@
+
+<h6> Diagramas na integra em Star UML no link abaixo - Arquivo "UseCase+ClassDiagram.mdj" </h6>
+<a href="https://github.com/RenanAbbade/Projeto_DS2">UseCase+ClassDiagram.mdj</a><br><br>
+
 ![](https://github.com/RenanAbbade/Projeto_DS2/blob/master/IMG/Esp2.PNG)
 ![](https://github.com/RenanAbbade/Projeto_DS2/blob/master/IMG/Esp2.1.PNG)
 <hr>
