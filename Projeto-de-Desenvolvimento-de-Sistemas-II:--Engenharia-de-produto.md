@@ -20,7 +20,7 @@
 <a href="https://github.com/RenanAbbade/Projeto_DS2">UseCase+ClassDiagram.mdj</a>
 <h4>Abrir o model no StarUML, como apresentado abaixo.</h4>
 
-<img src="https://github.com/RenanAbbade/Projeto_DS2/blob/master/open.PNG" alt="some text" width=700 height=500 style="float:center">
+<img src="https://github.com/RenanAbbade/Projeto_DS2/blob/master/IMG/open.PNG" alt="some text" width=700 height=500 style="float:center">
 <br><br>
 <hr>
 <a href="https://github.com/RenanAbbade/Projeto_DS2/blob/master/Especificacao1.pdf">Especificação do cenário  Criar conta para cliente  </a><br>
