@@ -23,6 +23,14 @@
 <img src="https://github.com/RenanAbbade/Projeto_DS2/blob/master/IMG/open.PNG" alt="some text" width=700 height=500 style="float:center">
 <br><br>
 
+<h4>Diagrama de classes principal</h4>
+<hr>
+<img src="https://github.com/RenanAbbade/Projeto_DS2/blob/master/IMG/Diagrama%20de%20classes%20principal.png" alt="some text" width=700 height=500 style="float:center">
+</hr><br>
+<h4>Diagrama de caso de uso principal</h4>
+<hr>
+<img src="https://github.com/RenanAbbade/Projeto_DS2/blob/master/IMG/Caso%20de%20uso%20principal.png" alt="some text" width=700 height=500 style="float:center">
+</hr>
 <hr>
 <h6> Gabriel Augusto & Renan Abbade </h6>
 </div>
