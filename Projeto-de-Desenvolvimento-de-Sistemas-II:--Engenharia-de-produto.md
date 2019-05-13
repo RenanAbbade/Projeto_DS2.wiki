@@ -20,7 +20,7 @@
 <h6> Diagramas em Star UML no link abaixo - Arquivo "DiagramasDoProjeto" </h6>
 <a href="https://github.com/RenanAbbade/Projeto_DS2">Diagramas do projeto</a><br><br>
 
-
+<h6> Abaixo, imagem demonstrando como abrir arquivos com a extensão mdj no StarUML </h6>
 <img src="https://github.com/RenanAbbade/Projeto_DS2/blob/master/IMG/open.PNG" alt="some text" width=700 height=500 style="float:center">
 <br><br>
 
